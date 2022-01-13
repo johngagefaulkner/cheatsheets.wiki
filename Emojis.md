@@ -6,3 +6,13 @@ These emojis only work on GitHub.
 | :atom:  | `:atom:`  |
 | :electron:  | `:electron:`  |
 | :basecamp:  | `:basecamp:`  |
+
+***
+
+# Twitter
+Even though you can't see these emojis (only a small rectangle box), you can still copy & paste them into a tweet.
+
+| Preview  | Code |
+| :---: | :--- |
+|   | `Twitter Logo (White)`  |
+|   | `Apple Logo (White)`  |
